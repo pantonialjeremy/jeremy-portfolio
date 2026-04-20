@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio ni Jeremy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <div class="logo-section">
+                    <div class="profile-pic" id="profile-pic">
+                        <img src="https://via.placeholder.com/50?text=JP" alt="Jeremy Pantonial Profile" id="profile-img">
+                        <div class="edit-overlay" id="edit-overlay">
+                            <i class="fas fa-camera"></i>
+                            <span>Change</span>
+                        </div>
+                        <input type="file" id="profile-input" accept="image/*" hidden>
+                    </div>
+                    <h1 class="logo">Jeremy Pantonial</h1>
+                </div>
+                <button class="hamburger" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <h2>Welcome to My Portfolio</h2>
+            <p>I'm a passionate developer creating amazing web experiences.</p>
+            <a href="#contact" class="btn">Get In Touch</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-grid">
+                <div class="about-card" data-modal="background">
+                    <i class="fas fa-user-graduate"></i>
+                    <h3>Background</h3>
+                    <p>Learn about my journey into web development</p>
+                    <button class="btn">Read More</button>
+                </div>
+                <div class="about-card" data-modal="experience">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>Experience</h3>
+                    <p>My professional experience and skills</p>
+                    <button class="btn">Read More</button>
+                </div>
+                <div class="about-card" data-modal="education">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Education</h3>
+                    <p>My educational background and certifications</p>
+                    <button class="btn">Read More</button>
+                </div>
+                <div class="about-card" data-modal="interests">
+                    <i class="fas fa-heart"></i>
+                    <h3>Interests</h3>
+                    <p>What I do outside of coding</p>
+                    <button class="btn">Read More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill">
+                    <i class="fas fa-database"></i>
+                    <span>MySQL</span>
+                </div>
+                <div class="skill">
+                    <i class="fab fa-html5"></i>
+                    <span>HTML</span>
+                </div>
+                <div class="skill">
+                    <i class="fab fa-visual-studio"></i>
+                    <span>Visual Studio</span>
+                </div>
+                <div class="skill">
+                    <i class="fas fa-server"></i>
+                    <span>Database Design</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project">
+                    <h3>Project 1</h3>
+                    <p>A web application built with React.</p>
+                    <button type="button" class="btn" data-modal="project1">View Project</button>
+                </div>
+                <div class="project">
+                    <h3>Project 2</h3>
+                    <p>An e-commerce site using Node.js.</p>
+                    <button type="button" class="btn" data-modal="project2">View Project</button>
+                </div>
+                <div class="project">
+                    <h3>Project 3</h3>
+                    <p>A portfolio website with animations.</p>
+                    <button type="button" class="btn" data-modal="project3">View Project</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <form id="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Jeremy Pantonial. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="background-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>My Background</h2>
+            <p>I’m Jeremy B. Pantonial, and I’m learning how to build websites and web applications. I started web development in college, beginning with HTML and CSS, and later explored JavaScript and other tools.</p>
+            <p>I’ve worked on small projects as part of my learning, and I’m continuously improving my skills to create simple and user-friendly websites.</p>
+        </div>
+    </div>
+
+    <div id="experience-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>My Experience</h2>
+            <p>As a full-stack developer, I have extensive experience with:</p>
+            <ul>
+                <li><strong>Frontend:</strong> HTML5, CSS3, JavaScript (ES6+), React, Vue.js, Angular</li>
+                <li><strong>Backend:</strong> Node.js, Express.js, Python (Django, Flask), PHP</li>
+                <li><strong>Databases:</strong> MongoDB, MySQL</li>
+                <li><strong>Tools:</strong> Git, Docker, AWS, Heroku</li>
+            </ul>
+            <p>I've worked on various projects including e-commerce sites, content management systems, and API integrations.</p>
+        </div>
+    </div>
+
+    <div id="education-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>My Education</h2>
+            <p><strong>Bachelor of Science in Computer Science</strong><br>
+            University Name, 2018-2022<br>
+            GPA: 3.8/4.0</p>
+            <p><strong>Relevant Certifications:</strong></p>
+            <ul>
+                <li>AWS Certified Developer - Associate</li>
+                <li>Google Cloud Professional Cloud Architect</li>
+                <li>React Developer Certification</li>
+            </ul>
+            <p>Continuous learning through online platforms like Udemy, Coursera, and freeCodeCamp.</p>
+        </div>
+    </div>
+
+    <div id="interests-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>My Interests</h2>
+            <p>Outside of coding, I enjoy:</p>
+            <ul>
+                <li>Reading tech blogs and staying updated with industry trends</li>
+                <li>Photography and digital art</li>
+                <li>Hiking and outdoor activities</li>
+                <li>Playing video games and board games</li>
+                <li>Contributing to open-source projects</li>
+            </ul>
+            <p>I believe in work-life balance and find inspiration in nature and creative pursuits.</p>
+        </div>
+    </div>
+
+    <!-- Project Modals -->
+    <div id="project1-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>React Web Application</h2>
+            <div class="project-details">
+                <div class="project-image">
+                    <img src="https://via.placeholder.com/400x250/667eea/FFFFFF?text=React+App" alt="Project 1 Screenshot">
+                </div>
+                <div class="project-info">
+                    <h3>Technologies Used:</h3>
+                    <ul>
+                        <li>React.js</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>CSS3</li>
+                        <li>REST API</li>
+                    </ul>
+                    <h3>Description:</h3>
+                    <p>A modern web application built with React featuring a responsive design, interactive components, and seamless user experience. The app includes user authentication, data visualization, and real-time updates.</p>
+                    <h3>Features:</h3>
+                    <ul>
+                        <li>User authentication system</li>
+                        <li>Responsive design for all devices</li>
+                        <li>Data visualization charts</li>
+                        <li>Real-time notifications</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="#" class="btn">Live Demo</a>
+                        <a href="#" class="btn">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="project2-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>E-commerce Platform</h2>
+            <div class="project-details">
+                <div class="project-image">
+                    <img src="https://via.placeholder.com/400x250/764ba2/FFFFFF?text=E-commerce" alt="Project 2 Screenshot">
+                </div>
+                <div class="project-info">
+                    <h3>Technologies Used:</h3>
+                    <ul>
+                        <li>Node.js</li>
+                        <li>Express.js</li>
+                        <li>MongoDB</li>
+                        <li>EJS Templates</li>
+                        <li>Stripe API</li>
+                    </ul>
+                    <h3>Description:</h3>
+                    <p>A full-stack e-commerce platform with secure payment processing, inventory management, and admin dashboard. Built with Node.js backend and modern web technologies.</p>
+                    <h3>Features:</h3>
+                    <ul>
+                        <li>Secure payment processing with Stripe</li>
+                        <li>User accounts and order history</li>
+                        <li>Admin dashboard for inventory management</li>
+                        <li>Product search and filtering</li>
+                        <li>Shopping cart and checkout</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="#" class="btn">Live Demo</a>
+                        <a href="#" class="btn">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="project3-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Animated Portfolio Website</h2>
+            <div class="project-details">
+                <div class="project-image">
+                    <img src="https://via.placeholder.com/400x250/ff6b6b/FFFFFF?text=Portfolio" alt="Project 3 Screenshot">
+                </div>
+                <div class="project-info">
+                    <h3>Technologies Used:</h3>
+                    <ul>
+                        <li>HTML5</li>
+                        <li>CSS3 Animations</li>
+                        <li>JavaScript</li>
+                        <li>GSAP Animation Library</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                    <h3>Description:</h3>
+                    <p>A creative portfolio website featuring smooth animations, interactive elements, and modern design principles. Showcases various projects with engaging visual effects and user interactions.</p>
+                    <h3>Features:</h3>
+                    <ul>
+                        <li>Smooth scroll animations</li>
+                        <li>Interactive hover effects</li>
+                        <li>Parallax scrolling</li>
+                        <li>Mobile-responsive design</li>
+                        <li>Optimized performance</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="#" class="btn">Live Demo</a>
+                        <a href="#" class="btn">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
